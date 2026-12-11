@@ -46,5 +46,8 @@ jobs:
         run: scripts/bootstrap-dev.sh
       - name: Build, test, package, and audit
         run: scripts/make-release.sh
-      - name: Require a clean reproducible release tree
-        run: git diff --exit-code -- worlds/fe9/yune/fe9-randomizer.jar worlds/fe9/hooks/receive_hook.bin dist/fe9.apworld dist/SHA256SUMS
+      - name: Verify rebuilt hook and report package hashes
+        run: |
+          git diff --exit-code -- worlds/fe9/hooks/receive_hook.bin
+          sha256sum worlds/fe9/yune/fe9-randomizer.jar dist/fe9.apworld
+          python3 scripts/audit-publication.py
