@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/ConfusedEvil/FE9-AP-World/security/advisories/new
+    about: Report security problems privately; do not disclose exploits or secrets in an issue.
+  - name: Installation and support policy
+    url: https://github.com/ConfusedEvil/FE9-AP-World/blob/main/SUPPORT.md
+    about: Read the supported-version and troubleshooting requirements first.

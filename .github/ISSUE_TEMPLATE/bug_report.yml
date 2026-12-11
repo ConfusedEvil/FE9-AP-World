@@ -1,0 +1,62 @@
+name: Bug report
+description: Report a reproducible problem without uploading copyrighted game data.
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not attach a ROM, extracted game file, memory card, save state, key,
+        private multiworld archive, password, or private server log. Read
+        SUPPORT.md before filing.
+  - type: dropdown
+    id: channel
+    attributes:
+      label: Release channel
+      options:
+        - Stable (main)
+        - Beta
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: APWorld version and SHA-256
+      placeholder: "0.10.0; checksum from SHA256SUMS"
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Archipelago, Java, Dolphin, chapter, turn, difficulty, and relevant YAML options.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction steps
+      description: Minimal numbered steps, including whether an in-game save reproduces it.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Sanitized client output
+      description: Remove addresses, passwords, room credentials, and private player data.
+      render: text
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I reproduced this without Gecko codes, cheats, save states, or unrelated patches.
+          required: true
+        - label: I have not attached copyrighted game data or private credentials.
+          required: true

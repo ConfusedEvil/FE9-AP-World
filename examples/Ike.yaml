@@ -1,0 +1,29 @@
+name: Ike
+description: Path of Radiance automated campaign checks and native item rewards
+game: "Fire Emblem: Path of Radiance"
+
+"Fire Emblem: Path of Radiance":
+  progression_balancing: 50
+  accessibility: items
+  # game_choice, normal, hard, maniac, or easy
+  campaign_difficulty: maniac
+
+  # endgame or chapter_17
+  goal: endgame
+
+  # Seed randomization controls.
+  randomize_enemy_classes: true
+  # Optional. Ike and Volke stay fixed for their AP promotion items.
+  randomize_playable_classes: false
+  # vanilla, redistribute, delta, or full
+  growth_randomization: vanilla
+  randomize_chapter_rewards: true
+  randomize_shops: true
+
+  # Archipelago reward groups.
+  progressive_weapon_ranks: true
+  growth_bands: true
+  skill_scrolls: true
+
+  # Removes Ashnard's blessed-armor damage immunity when enabled.
+  remove_ashnard_blessing: false

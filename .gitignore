@@ -1,0 +1,44 @@
+# Private/copyrighted source material and generated disc images
+/rom/
+/work/
+*.iso
+*.gcm
+*.rvz
+*.wbfs
+*.wia
+*.nkit*
+*.dol
+*.rel
+*.thp
+*.cmp
+*.cms
+*.arc
+*.7z
+*.sav
+*.raw
+*.gci
+*.dtm
+
+# Downloaded toolchains, emulator runtimes, and reference repositories
+/tools/
+/vendor/
+/.venv/
+
+# Python/editor artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+
+# Generated Archipelago packages and seed output
+*.apworld
+*.apfe9
+/output/
+.fe9-ap-state/
+
+# The reviewed release artifact is intentionally versioned. The publication
+# audit verifies that its contents byte-match the public worlds/fe9 sources.
+!/dist/fe9.apworld
+!/dist/SHA256SUMS
+
