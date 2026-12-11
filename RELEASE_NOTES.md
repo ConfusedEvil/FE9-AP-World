@@ -1,3 +1,18 @@
+# FE9 Archipelago 0.11.0-beta.1 beta distribution channel
+
+This prerelease establishes an easy-to-find GitHub beta download based on the
+fully tested 0.10.0 gameplay build. It contains no experimental gameplay
+changes yet; its only differences are beta version metadata and corrected
+cross-platform GitHub CI. Use stable 0.10.0 unless you are intentionally
+testing the beta installation/update path. Archipelago requires numeric world
+versions, so the package reports `0.11.0` internally while its Git tag and
+GitHub Release use `v0.11.0-beta.1`.
+
+Automated coverage: 102 tests and 480 subtests, a clean public-source Java and
+PowerPC rebuild, APWorld packaging, source/package audit, and game-asset scan.
+
+---
+
 # FE9 Archipelago 0.10.0 player-phase delivery and Linux validation
 
 This release uses player-patch protocol 13 and requires Archipelago Core 0.6.7

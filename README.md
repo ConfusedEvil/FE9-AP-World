@@ -7,9 +7,9 @@ of Fire Emblem: Path of Radiance.
 
 - `main` is the latest reviewed stable release. The current stable version is
   **0.10.0**.
-- `beta` is the active development and prerelease branch. Contributions target
-  `beta`; a tested beta is promoted to `main` rather than replacing the stable
-  download in place.
+- `beta` is the active development and prerelease branch. Its current package
+  is **0.11.0-beta.1**. Contributions target `beta`; a tested beta is promoted
+  to `main` rather than replacing the stable download in place.
 - This repository contains **no ROM, extracted Nintendo game data, save file,
   decryption key, texture, model, audio, or movie**. You must provide your own
   legally obtained North American disc image locally.
